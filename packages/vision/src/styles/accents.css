@@ -167,11 +167,11 @@
   }
 
   :root[data-style='slim'][data-accent='ink'] {
-    --ev-accent-rgb: 200, 198, 192;
-    --ev-accent-text: #e2e0db;
-    --ev-accent-strong: #e9e8e3;
-    --ev-accent-strong-hover: #f5f4f0;
-    --ev-text-on-accent: #181817;
+    --ev-accent-rgb: 200, 200, 200;
+    --ev-accent-text: #e3e3e3;
+    --ev-accent-strong: #ededed;
+    --ev-accent-strong-hover: #f7f7f7;
+    --ev-text-on-accent: #111111;
   }
 
   :root[data-style='slim'][data-theme='light']:not([data-accent]) {
@@ -223,10 +223,10 @@
   }
 
   :root[data-style='slim'][data-theme='light'][data-accent='ink'] {
-    --ev-accent-rgb: 60, 56, 48;
-    --ev-accent-text: #2e2b25;
-    --ev-accent-strong: #2a2824;
-    --ev-accent-strong-hover: #3a3731;
-    --ev-text-on-accent: #fcfbf8;
+    --ev-accent-rgb: 56, 56, 56;
+    --ev-accent-text: #2a2a2a;
+    --ev-accent-strong: #262626;
+    --ev-accent-strong-hover: #383838;
+    --ev-text-on-accent: #ffffff;
   }
 }

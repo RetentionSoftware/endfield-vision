@@ -17,7 +17,7 @@
 
 [![Components](https://img.shields.io/badge/components-144-7b93ff)](#что-внутри)
 [![Hooks](https://img.shields.io/badge/hooks-30-7b93ff)](#что-внутри)
-[![Tokens](https://img.shields.io/badge/tokens-175-7b93ff)](packages/vision/README.ru.md#токены-главное)
+[![Tokens](https://img.shields.io/badge/tokens-176-7b93ff)](packages/vision/README.ru.md#токены-главное)
 [![Tests](https://img.shields.io/badge/tests-593-2f9e44)](packages/vision/src/__tests__)
 [![Languages](https://img.shields.io/badge/i18n-EN%20%7C%20RU-7b93ff)](packages/vision/README.ru.md#язык)
 
@@ -86,7 +86,7 @@ bun add endfield-vision
 К каждому [релизу на GitHub](https://github.com/RetentionSoftware/endfield-vision/releases) приложена та же сборка - архив `endfield-vision-<версия>.tgz`:
 
 ```bash
-npm install https://github.com/RetentionSoftware/endfield-vision/releases/download/v2.2.14/endfield-vision-2.2.14.tgz
+npm install https://github.com/RetentionSoftware/endfield-vision/releases/download/v2.2.15/endfield-vision-2.2.15.tgz
 ```
 
 </details>

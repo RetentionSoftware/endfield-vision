@@ -27,7 +27,7 @@
     height: var(--ev-select-h);
     padding: 0 var(--ev-space-3) 0 var(--ev-space-4);
     background: var(--ev-surface-input);
-    border: 1px solid var(--ev-border-control);
+    border: 1px solid var(--ev-border-field);
     border-radius: var(--ev-radius);
     color: var(--ev-text);
     text-align: left;

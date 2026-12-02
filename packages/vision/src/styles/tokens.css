@@ -40,6 +40,9 @@
     --ev-border-strong: #2f3846;
     --ev-border-control: #56627a;
     --ev-border-hover: #6b7790;
+    /* Рамка поля ввода в покое: в 2.5 раза тише --ev-border-control; наведение - --ev-border-hover, фокус - акцент.
+       Считается от --ev-border-control, поэтому верна для всех тем и стилей. */
+    --ev-border-field: color-mix(in srgb, var(--ev-border-control) 40%, transparent);
 
     /* --- Текст --- */
     --ev-text: #e7eaf0;
@@ -316,39 +319,39 @@
 
   /*
    * Стиль Slim («Утончённый»): <html data-style="slim">. Плоский и спокойный:
-   * нейтрали с лёгким тёплым оттенком, без свечения, выбранное - нейтральным тоном, подписи без капса.
+   * чистые нейтральные серые (тёмная - глубокий графит, светлая - почти белый), без свечения, выбранное - нейтральным тоном, подписи без капса.
    * Размеры (высоты контролов, отступы, кегль) те же, что в Default.
    * Правила компонентов - в slim.css (слой ev.styles).
    *
-   * Контраст (тёмная): --ev-text-muted 5.8 к --ev-surface-1, 4.8 к --ev-surface-3;
-   * --ev-border-control 3.6 к фону поля. Светлая: --ev-text-muted 5.8 / 4.7, рамка поля 3.4.
+   * Контраст (тёмная): --ev-text-muted 6.2 к --ev-surface-1, 5.2 к --ev-surface-3;
+   * --ev-border-control 3.8 к фону поля. Светлая: --ev-text-muted 6.1 / 5.1, рамка поля 3.5.
    */
   :root[data-style='slim'] {
-    --ev-bg: #181817;
-    --ev-surface-1: #20201e;
-    --ev-surface-2: #272725;
-    --ev-surface-3: #2f2e2c;
-    --ev-surface-input: #1b1b1a;
-    --ev-surface-overlay: rgba(8, 8, 7, 0.62);
-    --ev-surface-tooltip: #363533;
+    --ev-bg: #111111;
+    --ev-surface-1: #181818;
+    --ev-surface-2: #1f1f1f;
+    --ev-surface-3: #282828;
+    --ev-surface-input: #141414;
+    --ev-surface-overlay: rgba(0, 0, 0, 0.62);
+    --ev-surface-tooltip: #303030;
     --ev-surface-nested: var(--ev-surface-2);
 
-    --ev-tint-1: rgba(255, 253, 248, 0.025);
-    --ev-tint-2: rgba(255, 253, 248, 0.045);
-    --ev-tint-3: rgba(255, 253, 248, 0.07);
-    --ev-tint-4: rgba(255, 253, 248, 0.1);
+    --ev-tint-1: rgba(255, 255, 255, 0.025);
+    --ev-tint-2: rgba(255, 255, 255, 0.045);
+    --ev-tint-3: rgba(255, 255, 255, 0.07);
+    --ev-tint-4: rgba(255, 255, 255, 0.1);
 
-    --ev-border-soft: rgba(255, 253, 248, 0.05);
-    --ev-border: #2f2f2c;
-    --ev-border-strong: #3c3b38;
-    --ev-border-control: #74726c;
-    --ev-border-hover: #8a8881;
+    --ev-border-soft: rgba(255, 255, 255, 0.05);
+    --ev-border: #282828;
+    --ev-border-strong: #343434;
+    --ev-border-control: #717171;
+    --ev-border-hover: #8a8a8a;
 
-    --ev-text: #ecebe8;
-    --ev-text-secondary: #c0beb8;
-    --ev-text-muted: #9c9a93;
-    --ev-text-disabled: #686660;
-    --ev-text-on-solid: #181817;
+    --ev-text: #ededed;
+    --ev-text-secondary: #bdbdbd;
+    --ev-text-muted: #999999;
+    --ev-text-disabled: #636363;
+    --ev-text-on-solid: #111111;
 
     --ev-success-rgb: 127, 191, 149;
     --ev-success-strong: #3f7d57;
@@ -360,9 +363,9 @@
     --ev-info-rgb: 134, 174, 214;
     --ev-violet-rgb: 182, 166, 224;
 
-    --ev-chart-grid: #2f2f2c;
-    --ev-chart-axis: #3c3b38;
-    --ev-chart-crosshair: #74726c;
+    --ev-chart-grid: #282828;
+    --ev-chart-axis: #343434;
+    --ev-chart-crosshair: #717171;
 
     --ev-radius-xs: 4px;
     --ev-radius-sm: 6px;
@@ -400,31 +403,31 @@
   }
 
   :root[data-style='slim'][data-theme='light'] {
-    --ev-bg: #f5f4ef;
-    --ev-surface-1: #fcfbf8;
-    --ev-surface-2: #f0eee8;
-    --ev-surface-3: #e8e5dd;
-    --ev-surface-input: #fcfbf8;
-    --ev-surface-overlay: rgba(28, 27, 24, 0.35);
-    --ev-surface-tooltip: #2b2a27;
+    --ev-bg: #f8f8f8;
+    --ev-surface-1: #ffffff;
+    --ev-surface-2: #f3f3f3;
+    --ev-surface-3: #ebebeb;
+    --ev-surface-input: #ffffff;
+    --ev-surface-overlay: rgba(0, 0, 0, 0.32);
+    --ev-surface-tooltip: #262626;
     --ev-surface-nested: var(--ev-surface-2);
 
-    --ev-tint-1: rgba(40, 30, 10, 0.025);
-    --ev-tint-2: rgba(40, 30, 10, 0.045);
-    --ev-tint-3: rgba(40, 30, 10, 0.07);
-    --ev-tint-4: rgba(40, 30, 10, 0.1);
+    --ev-tint-1: rgba(0, 0, 0, 0.025);
+    --ev-tint-2: rgba(0, 0, 0, 0.045);
+    --ev-tint-3: rgba(0, 0, 0, 0.07);
+    --ev-tint-4: rgba(0, 0, 0, 0.1);
 
-    --ev-border-soft: rgba(40, 30, 10, 0.06);
-    --ev-border: #e4e1d8;
-    --ev-border-strong: #d4d0c5;
-    --ev-border-control: #8c877c;
-    --ev-border-hover: #6f6b62;
+    --ev-border-soft: rgba(0, 0, 0, 0.06);
+    --ev-border: #e6e6e6;
+    --ev-border-strong: #d6d6d6;
+    --ev-border-control: #8a8a8a;
+    --ev-border-hover: #6b6b6b;
 
-    --ev-text: #1c1b18;
-    --ev-text-secondary: #4b4841;
-    --ev-text-muted: #66625a;
-    --ev-text-disabled: #a6a297;
-    --ev-text-on-solid: #fcfbf8;
+    --ev-text: #171717;
+    --ev-text-secondary: #474747;
+    --ev-text-muted: #626262;
+    --ev-text-disabled: #a3a3a3;
+    --ev-text-on-solid: #ffffff;
 
     --ev-success-rgb: 47, 122, 79;
     --ev-success-strong: #2f7a4f;
@@ -436,15 +439,15 @@
     --ev-info-rgb: 47, 95, 143;
     --ev-violet-rgb: 106, 85, 176;
 
-    --ev-chart-grid: #e9e6de;
-    --ev-chart-axis: #d4d0c5;
-    --ev-chart-crosshair: #8c877c;
+    --ev-chart-grid: #ebebeb;
+    --ev-chart-axis: #d6d6d6;
+    --ev-chart-crosshair: #8a8a8a;
 
     /* Карточку на светлом фоне отделяет волосяная линия, не тень; размер элемента не меняется. */
-    --ev-shadow-card: 0 0 0 1px rgba(40, 30, 10, 0.07);
-    --ev-shadow-sm: 0 1px 2px rgba(40, 30, 10, 0.06);
-    --ev-shadow: 0 4px 12px rgba(40, 30, 10, 0.07);
-    --ev-shadow-pop: 0 8px 24px rgba(40, 30, 10, 0.1), 0 0 0 1px var(--ev-border);
-    --ev-shadow-modal: 0 16px 48px rgba(40, 30, 10, 0.14), 0 0 0 1px var(--ev-border);
+    --ev-shadow-card: 0 0 0 1px rgba(0, 0, 0, 0.07);
+    --ev-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+    --ev-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    --ev-shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.1), 0 0 0 1px var(--ev-border);
+    --ev-shadow-modal: 0 16px 48px rgba(0, 0, 0, 0.14), 0 0 0 1px var(--ev-border);
   }
 }

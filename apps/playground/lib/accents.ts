@@ -14,7 +14,7 @@ export const COPPER: AccentPreset = {
   dark: { accent: '#e8915a', text: '#f0a878', strong: '#b4532a', strongHover: '#a54b25', onStrong: '#ffffff' },
   light: { accent: '#b4532a', text: '#9a4521', strong: '#b4532a', strongHover: '#9e4722', onStrong: '#ffffff' },
   // Slim, тёмная тема: светлая заливка с тёмным текстом - как у нейтральных пресетов.
-  slim: { dark: { accent: '#d99a70', text: '#e3ae8a', strong: '#e3ae8a', strongHover: '#ecbe9e', onStrong: '#181817' } },
+  slim: { dark: { accent: '#d99a70', text: '#e3ae8a', strong: '#e3ae8a', strongHover: '#ecbe9e', onStrong: '#111111' } },
 }
 
 export type AppAccent = (typeof ACCENTS)[number] | 'copper'

@@ -100,7 +100,7 @@
     width: 100%;
     height: var(--ev-input-h);
     background: var(--ev-surface-input);
-    border: 1px solid var(--ev-border-control);
+    border: 1px solid var(--ev-border-field);
     border-radius: var(--ev-radius);
     color: var(--ev-text);
     transition:
@@ -300,7 +300,7 @@
     min-height: 72px;
     padding: var(--ev-space-3) var(--ev-space-4);
     background: var(--ev-surface-input);
-    border: 1px solid var(--ev-border-control);
+    border: 1px solid var(--ev-border-field);
     border-radius: var(--ev-radius);
     line-height: var(--ev-lh);
     resize: vertical;
